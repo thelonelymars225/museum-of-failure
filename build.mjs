@@ -19,15 +19,24 @@ const pad = (n) => String(n).padStart(3, "0");
 
 // ---------- prepare data ----------
 
-const imageFiles = fs.existsSync(IMAGES) ? fs.readdirSync(IMAGES) : [];
+const imageFiles = fs.existsSync(IMAGES) ? fs.readdirSync(IMAGES).filter((f) => !f.startsWith(".")) : [];
+const usedFiles = new Set();
 
 const items = exhibits.map((e, i) => {
-  const image = IMAGE_EXTS.map((ext) => e.slug + ext).find((f) => imageFiles.includes(f)) || null;
+  // Match photos case-insensitively (Foot-Lettuce.JPG works); publish them under a lowercase name.
+  const source =
+    imageFiles.find((f) => {
+      const ext = path.extname(f).toLowerCase();
+      return IMAGE_EXTS.includes(ext) && path.basename(f, path.extname(f)).toLowerCase() === e.slug;
+    }) || null;
+  if (source) usedFiles.add(source);
+  const image = source ? e.slug + path.extname(source).toLowerCase() : null;
   const year = (e.date.match(/\d{4}/) || ["0000"])[0];
   return {
     ...e,
     num: pad(i + 1),
     accession: `MOF.${year}.${pad(i + 1)}`,
+    source,
     image,
     href: `exhibits/${e.slug}.html`,
     wingName: wings.find((w) => w.key === e.wing).name,
@@ -365,9 +374,43 @@ items.forEach((x, i) => write(`exhibits/${x.slug}.html`, exhibitPage(x, i)));
 
 fs.copyFileSync(path.join(ROOT, "style.css"), path.join(OUT, "style.css"));
 for (const x of items) {
-  if (x.image) fs.copyFileSync(path.join(IMAGES, x.image), path.join(OUT, "images", x.image));
+  if (x.image) fs.copyFileSync(path.join(IMAGES, x.source), path.join(OUT, "images", x.image));
 }
 fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
 
+// ---------- README photo checklist ----------
+
+const README = path.join(ROOT, "README.md");
+const START = "<!-- checklist:start -->";
+const END = "<!-- checklist:end -->";
+if (fs.existsSync(README)) {
+  const md = fs.readFileSync(README, "utf8");
+  const a = md.indexOf(START);
+  const b = md.indexOf(END);
+  if (a !== -1 && b > a) {
+    const tables = wings
+      .map((w) => {
+        const rows = items
+          .filter((x) => x.wing === w.key)
+          .map((x) => `| \`${x.slug}\` | ${x.photo} | ${x.image ? "added" : "missing"} |`)
+          .join("\n");
+        return `### ${w.name}\n\n| Name the file | Photo to find | Status |\n|---|---|---|\n${rows}`;
+      })
+      .join("\n\n");
+    fs.writeFileSync(README, md.slice(0, a + START.length) + "\n\n" + tables + "\n\n" + md.slice(b));
+  }
+}
+
+// ---------- report ----------
+
 const missing = items.filter((x) => !x.image);
 console.log(`Built ${total} exhibits into docs/ (${total - missing.length} with photos, ${missing.length} pending).`);
+
+for (const f of imageFiles.filter((f) => !usedFiles.has(f))) {
+  const ext = path.extname(f).toLowerCase();
+  if (ext === ".heic" || ext === ".heif") {
+    console.warn(`Warning: images/${f} is HEIC, which browsers can't show. Export it as JPG.`);
+  } else {
+    console.warn(`Warning: images/${f} doesn't match any exhibit. Name it after a slug, e.g. foot-lettuce.jpg.`);
+  }
+}
