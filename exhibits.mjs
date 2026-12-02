@@ -34,6 +34,8 @@ export const exhibits = [
     medium: "Shredded lettuce, two plastic bins, one pair of work shoes",
     note: "Posted anonymously to an image board. The restaurant was identified from the photo's location data within minutes.",
     photo: "Shoes standing in two bins of lettuce",
+    credit: "Anonymous, 2012 (via Wikipedia)",
+    creditUrl: "https://en.wikipedia.org/wiki/Burger_King_foot_lettuce",
     isNew: true,
   },
   {
@@ -55,6 +57,8 @@ export const exhibits = [
     medium: "Bacon sandwich, one Leader of the Opposition",
     note: "Photographed during a campaign visit. The sandwich was eaten. The photographs were not kind.",
     photo: "Ed Miliband mid-bite",
+    credit: "Jeremy Selwyn (via Wikipedia)",
+    creditUrl: "https://en.wikipedia.org/wiki/Ed_Miliband_bacon_sandwich_photograph",
   },
   {
     slug: "glue-pizza",
@@ -75,6 +79,8 @@ export const exhibits = [
     medium: "Synthetic video, synthetic pasta, synthetic Will Smith",
     note: "An early demonstration of AI-generated video. Neither the man, the spaghetti, nor the eating are real. Retained as the benchmark against which all later progress is measured.",
     photo: "A frame from the AI video",
+    credit: "chaindrop on Reddit / Wikimedia Commons (public domain)",
+    creditUrl: "https://en.wikipedia.org/wiki/Will_Smith_eating_spaghetti_test",
   },
 
   // ---------- Hall of Events That Did Not Happen ----------
@@ -86,7 +92,9 @@ export const exhibits = [
     origin: "DashCon, Schaumburg, Illinois, USA",
     medium: "Inflatable ball pit, approximately one hour",
     note: "Offered to attendees as compensation after headline events were cancelled. The ball pit was small. The hour was not extended.",
-    photo: "The small inflatable ball pit",
+    photo: "A small inflatable ball pit alone in an empty convention hall",
+    credit: "notsafeforweabs (via Wikipedia)",
+    creditUrl: "https://en.wikipedia.org/wiki/DashCon",
   },
 
   // ---------- Screening Room ----------
@@ -99,6 +107,8 @@ export const exhibits = [
     medium: "Computer-generated hedgehog, human teeth",
     note: "Following public response to the trailer, the film was delayed and the character redesigned. The original design has since appeared in other works, mostly as a warning.",
     photo: "The original Sonic design, teeth visible",
+    credit: "Paramount Pictures / Sega (via Wikipedia)",
+    creditUrl: "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(film)",
   },
   {
     slug: "cats-2019",
@@ -108,7 +118,9 @@ export const exhibits = [
     origin: "Cats, Universal Pictures",
     medium: "Celebrities, computer-generated fur, human hands",
     note: "An updated version with improved visual effects was sent to cinemas after the film had already opened.",
-    photo: "Any still of the cast in digital fur",
+    photo: "The Cats film poster",
+    credit: "Universal Pictures (via Wikipedia)",
+    creditUrl: "https://en.wikipedia.org/wiki/Cats_(2019_film)",
   },
 
   // ---------- Live Demo Wing ----------
@@ -169,6 +181,8 @@ export const exhibits = [
     medium: "Google Glass Explorer Edition, water, one early adopter",
     note: "Intended to show that the device could be worn anywhere. It answered a different question.",
     photo: "The Google Glass shower selfie",
+    credit: "Via Silicon Republic",
+    creditUrl: "https://www.siliconrepublic.com/gear/robert-scoble-wears-google-glass-in-the-shower-memes",
   },
   {
     slug: "metaverse-selfie",
@@ -179,6 +193,8 @@ export const exhibits = [
     medium: "Avatar, virtual Eiffel Tower, virtual cathedral",
     note: "Posted to celebrate the platform's launch in France and Spain. Its author later described the image as \"pretty basic\" and posted an improved version.",
     photo: "Zuckerberg's avatar selfie with the Eiffel Tower",
+    credit: "Meta (via PC Gamer)",
+    creditUrl: "https://www.pcgamer.com/mark-zuckerberg-spent-dollar10b-on-the-metaverse-and-all-he-got-was-this-stupid-selfie/",
   },
   {
     slug: "chevy-chatbot",
@@ -188,7 +204,9 @@ export const exhibits = [
     origin: "Chevrolet of Watsonville, California, USA",
     medium: "Customer service chatbot, new SUV, one dollar",
     note: "A visitor instructed the dealership's chatbot to agree with everything the customer said. It agreed to sell a new Tahoe for $1. No sale was completed.",
-    photo: "Screenshot of the chatbot accepting the $1 offer",
+    photo: "A Chevy Tahoe under a 'Sold for $1' headline",
+    credit: "Via autoevolution",
+    creditUrl: "https://www.autoevolution.com/news/someone-convinced-a-chatgpt-powered-chevy-dealer-to-sell-81k-tahoe-for-just-1-226451.html",
   },
 
   // ---------- Archive Room ----------
@@ -237,6 +255,8 @@ export const exhibits = [
     medium: "Red bus, paint, one figure",
     note: "Toured the country during the 2016 referendum. The UK Statistics Authority later called the figure a clear misuse of official statistics.",
     photo: "The red Vote Leave bus with the NHS slogan",
+    credit: "Berkshire Bus Pics (via Wikipedia)",
+    creditUrl: "https://en.wikipedia.org/wiki/Vote_Leave_bus",
   },
   {
     slug: "ever-given",
@@ -272,7 +292,9 @@ export const exhibits = [
     origin: "Sanctuary of Mercy, Borja, Spain",
     medium: "Fresco, c. 1930; amateur restoration, 2012",
     note: "An amateur restoration of a deteriorating church fresco. The town now receives visitors who travel specifically to see it.",
-    photo: "The restored fresco, ideally next to the original",
+    photo: "The Ecce Homo fresco after the 2012 restoration",
+    credit: "Via Wikipedia",
+    creditUrl: "https://en.wikipedia.org/wiki/Ecce_Homo_(Garc%C3%ADa_Mart%C3%ADnez_and_Gim%C3%A9nez)",
   },
   {
     slug: "ronaldo-bust",
@@ -282,7 +304,9 @@ export const exhibits = [
     origin: "Madeira Airport, Funchal, Portugal",
     medium: "Bronze",
     note: "Unveiled at the ceremony renaming the airport in the subject's honour, in the subject's presence.",
-    photo: "The Ronaldo bust",
+    photo: "Cristiano Ronaldo next to his bust at the unveiling",
+    credit: "Via Euronews",
+    creditUrl: "https://www.euronews.com/2017/03/29/bizarre-bust-of-ronaldo-unveiled",
   },
   {
     slug: "scary-lucy",
@@ -292,7 +316,9 @@ export const exhibits = [
     origin: "Lucille Ball Memorial Park, Celoron, New York, USA",
     medium: "Bronze",
     note: "Displayed for several years in the town where the comedian grew up, until a public campaign led to its replacement. The original was kept, and moved.",
-    photo: "The original Lucille Ball statue",
+    photo: "The original Lucille Ball statue in the park",
+    credit: "AP (via NPR)",
+    creditUrl: "https://www.npr.org/sections/thetwo-way/2016/08/05/488386630/a-new-lucille-ball-statue-replaces-scary-one-in-her-hometown",
   },
   {
     slug: "st-george-estella",
@@ -302,7 +328,9 @@ export const exhibits = [
     origin: "Church of San Miguel, Estella, Navarre, Spain",
     medium: "16th-century polychrome wood; paint",
     note: "Repainted during an unauthorised restoration. Professional conservators later removed the new paint.",
-    photo: "The repainted statue",
+    photo: "The statue before, after the 2018 repaint, and after conservation",
+    credit: "Via Smithsonian Magazine",
+    creditUrl: "https://www.smithsonianmag.com/smart-news/spanish-statue-st-george-undergoes-unrestoration-remove-botched-paint-job-180972481/",
   },
 
   // ---------- Engineering & Transport ----------
@@ -350,7 +378,9 @@ export const exhibits = [
     origin: "Kennebunkport, Maine, USA",
     medium: "Segway, one President of the United States",
     note: "The manufacturer later explained that the device had not been switched on.",
-    photo: "George W. Bush mid-fall from the Segway",
+    photo: "A photo sequence of George W. Bush falling off a Segway",
+    credit: "Via bikexprt.com",
+    creditUrl: "https://bikexprt.com/witness/product/bushfalls.htm",
   },
   {
     slug: "sinclair-c5",

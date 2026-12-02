@@ -43,24 +43,24 @@ Updated on every build.
 | Name the file | Photo to find | Status |
 |---|---|---|
 | `fyre-sandwich` | Two slices of cheese on bread with a side salad in a foam box | added |
-| `foot-lettuce` | Shoes standing in two bins of lettuce | missing |
+| `foot-lettuce` | Shoes standing in two bins of lettuce | added |
 | `bitcoin-pizza` | The two Papa John's pizzas | missing |
-| `miliband-bacon-sandwich` | Ed Miliband mid-bite | missing |
+| `miliband-bacon-sandwich` | Ed Miliband mid-bite | added |
 | `glue-pizza` | Screenshot of the AI answer recommending glue | missing |
-| `will-smith-spaghetti` | A frame from the AI video | missing |
+| `will-smith-spaghetti` | A frame from the AI video | added |
 
 ### Hall of Events That Did Not Happen
 
 | Name the file | Photo to find | Status |
 |---|---|---|
-| `dashcon-ball-pit` | The small inflatable ball pit | missing |
+| `dashcon-ball-pit` | A small inflatable ball pit alone in an empty convention hall | added |
 
 ### Screening Room
 
 | Name the file | Photo to find | Status |
 |---|---|---|
-| `ugly-sonic` | The original Sonic design, teeth visible | missing |
-| `cats-2019` | Any still of the cast in digital fur | missing |
+| `ugly-sonic` | The original Sonic design, teeth visible | added |
+| `cats-2019` | The Cats film poster | added |
 
 ### Live Demo Wing
 
@@ -70,9 +70,9 @@ Updated on every build.
 | `cybertruck-window` | Tesla's designer next to the Cybertruck's cracked window on stage | added |
 | `windows-98-crash` | A Windows 98 blue screen error | added |
 | `galaxy-note-7` | A ferry notice for owners of the Samsung Galaxy Note 7 | added |
-| `google-glass-shower` | The Google Glass shower selfie | missing |
-| `metaverse-selfie` | Zuckerberg's avatar selfie with the Eiffel Tower | missing |
-| `chevy-chatbot` | Screenshot of the chatbot accepting the $1 offer | missing |
+| `google-glass-shower` | The Google Glass shower selfie | added |
+| `metaverse-selfie` | Zuckerberg's avatar selfie with the Eiffel Tower | added |
+| `chevy-chatbot` | A Chevy Tahoe under a 'Sold for $1' headline | added |
 
 ### Archive Room
 
@@ -81,7 +81,7 @@ Updated on every build.
 | `dewey-defeats-truman` | Truman holding up the Dewey Defeats Truman front page | added |
 | `brazil-germany` | Brazil and Germany players during the 2014 semi-final in Belo Horizonte | added |
 | `maguire-signing` | Harry Maguire in a Manchester United shirt at Old Trafford | added |
-| `brexit-bus` | The red Vote Leave bus with the NHS slogan | missing |
+| `brexit-bus` | The red Vote Leave bus with the NHS slogan | added |
 | `ever-given` | The Ever Given wedged across the Suez Canal, seen from the International Space Station | added |
 | `tesla-roadster` | The Tesla Roadster prototype at its launch event in November 2017 | added |
 
@@ -89,10 +89,10 @@ Updated on every build.
 
 | Name the file | Photo to find | Status |
 |---|---|---|
-| `ecce-homo` | The restored fresco, ideally next to the original | missing |
-| `ronaldo-bust` | The Ronaldo bust | missing |
-| `scary-lucy` | The original Lucille Ball statue | missing |
-| `st-george-estella` | The repainted statue | missing |
+| `ecce-homo` | The Ecce Homo fresco after the 2012 restoration | added |
+| `ronaldo-bust` | Cristiano Ronaldo next to his bust at the unveiling | added |
+| `scary-lucy` | The original Lucille Ball statue in the park | added |
+| `st-george-estella` | The statue before, after the 2018 repaint, and after conservation | added |
 
 ### Engineering & Transport
 
@@ -101,7 +101,7 @@ Updated on every build.
 | `leaning-tower` | The Leaning Tower of Pisa | added |
 | `corvette-sinkhole` | A Corvette crushed in the sinkhole, displayed at the National Corvette Museum | added |
 | `walkie-scorchie` | 20 Fenchurch Street seen from street level | added |
-| `bush-segway` | George W. Bush mid-fall from the Segway | missing |
+| `bush-segway` | A photo sequence of George W. Bush falling off a Segway | added |
 | `sinclair-c5` | A Sinclair C5 seen from the side | added |
 | `pontiac-aztek` | A red 2001 Pontiac Aztek | added |
 | `starship` | Starship lifting off on its first integrated test flight | added |
