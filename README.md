@@ -60,7 +60,7 @@ Updated on every build.
 | Name the file | Photo to find | Status |
 |---|---|---|
 | `ugly-sonic` | The original Sonic design, teeth visible | added |
-| `cats-2019` | Rebel Wilson's cat watching a line of dancing cockroaches with human faces | added |
+| `cats-2019` | The tap-dancing cockroaches with human faces | added |
 | `emoji-movie-poop` | Sir Patrick Stewart holding the poop emoji (edited image) | added |
 
 ### Live Demo Wing
