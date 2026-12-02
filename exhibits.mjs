@@ -122,6 +122,19 @@ export const exhibits = [
     credit: "Universal Pictures (via Rotten Tomatoes)",
     creditUrl: "https://editorial.rottentomatoes.com/article/you-can-now-watch-10-insane-scenes-from-cats-free/",
   },
+  {
+    slug: "emoji-movie-poop",
+    wing: "screening-room",
+    title: "For Services to Drama",
+    date: "July 2017",
+    origin: "The Emoji Movie, Sony Pictures Animation",
+    medium: "Knight of the realm, poop emoji, image-editing software",
+    note: "Voiced by Sir Patrick Stewart (1940–2026), whose roles also included Macbeth, Prospero and Claudius. The film went on to win the Razzie for Worst Picture.",
+    photo: "Sir Patrick Stewart holding the poop emoji (edited image)",
+    credit: "GeekTyrant (edited photograph)",
+    creditUrl: "https://geektyrant.com/news/patrick-stewart-will-play-poop-emoji-in-the-emoji-movie-and-i-still-wont-see-it",
+    isNew: true,
+  },
 
   // ---------- Live Demo Wing ----------
   {
