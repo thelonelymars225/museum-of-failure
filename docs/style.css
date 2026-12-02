@@ -227,6 +227,7 @@ h2 {
 .photo { text-align: center; margin-bottom: 16px; }
 
 .photo img {
+  max-height: 520px;
   max-width: 100%;
   padding: 6px;
   background: #ffffff;

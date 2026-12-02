@@ -249,7 +249,8 @@ function exhibitPage(x, i) {
       </div>
     </div>`;
 
-  const creditRow = x.credit ? `\n      <tr><th>Photograph</th><td>${esc(x.credit)}</td></tr>` : "";
+  const creditText = x.creditUrl ? `<a href="${esc(x.creditUrl)}">${esc(x.credit)}</a>` : esc(x.credit || "");
+  const creditRow = x.credit ? `\n      <tr><th>Photograph</th><td>${creditText}</td></tr>` : "";
 
   const content = `    <p class="exhibit-no">Exhibit ${x.num} of ${pad(total)}</p>
     <h2>${esc(x.title)}</h2>

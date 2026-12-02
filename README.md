@@ -66,10 +66,10 @@ Updated on every build.
 
 | Name the file | Photo to find | Status |
 |---|---|---|
-| `diablo-immortal` | The developer on stage during the Q&A | missing |
-| `cybertruck-window` | The Cybertruck on stage with both windows cracked | missing |
-| `windows-98-crash` | Bill Gates next to the blue screen | missing |
-| `galaxy-note-7` | A burnt Galaxy Note 7 | missing |
+| `diablo-immortal` | The Diablo Immortal Q&A panel on stage at BlizzCon 2018 | added |
+| `cybertruck-window` | Tesla's designer next to the Cybertruck's cracked window on stage | added |
+| `windows-98-crash` | A Windows 98 blue screen error | added |
+| `galaxy-note-7` | A ferry notice for owners of the Samsung Galaxy Note 7 | added |
 | `google-glass-shower` | The Google Glass shower selfie | missing |
 | `metaverse-selfie` | Zuckerberg's avatar selfie with the Eiffel Tower | missing |
 | `chevy-chatbot` | Screenshot of the chatbot accepting the $1 offer | missing |
@@ -78,12 +78,12 @@ Updated on every build.
 
 | Name the file | Photo to find | Status |
 |---|---|---|
-| `dewey-defeats-truman` | Truman holding up the newspaper | missing |
-| `brazil-germany` | The 1-7 scoreboard | missing |
-| `maguire-signing` | Harry Maguire holding up the United shirt | missing |
+| `dewey-defeats-truman` | Truman holding up the Dewey Defeats Truman front page | added |
+| `brazil-germany` | Brazil and Germany players during the 2014 semi-final in Belo Horizonte | added |
+| `maguire-signing` | Harry Maguire in a Manchester United shirt at Old Trafford | added |
 | `brexit-bus` | The red Vote Leave bus with the NHS slogan | missing |
-| `ever-given` | The ship wedged in the canal, tiny excavator in front | missing |
-| `tesla-roadster` | Elon Musk on stage with the red Roadster | missing |
+| `ever-given` | The Ever Given wedged across the Suez Canal, seen from the International Space Station | added |
+| `tesla-roadster` | The Tesla Roadster prototype at its launch event in November 2017 | added |
 
 ### Gallery of Restored Masterpieces
 
@@ -98,12 +98,12 @@ Updated on every build.
 
 | Name the file | Photo to find | Status |
 |---|---|---|
-| `leaning-tower` | The Leaning Tower of Pisa | missing |
-| `corvette-sinkhole` | The sinkhole with the cars inside | missing |
-| `walkie-scorchie` | The melted car, or the building | missing |
+| `leaning-tower` | The Leaning Tower of Pisa | added |
+| `corvette-sinkhole` | A Corvette crushed in the sinkhole, displayed at the National Corvette Museum | added |
+| `walkie-scorchie` | 20 Fenchurch Street seen from street level | added |
 | `bush-segway` | George W. Bush mid-fall from the Segway | missing |
-| `sinclair-c5` | A Sinclair C5 on the road | missing |
-| `pontiac-aztek` | A Pontiac Aztek, tent attached if possible | missing |
-| `starship` | The Starship explosion | missing |
+| `sinclair-c5` | A Sinclair C5 seen from the side | added |
+| `pontiac-aztek` | A red 2001 Pontiac Aztek | added |
+| `starship` | Starship lifting off on its first integrated test flight | added |
 
 <!-- checklist:end -->
