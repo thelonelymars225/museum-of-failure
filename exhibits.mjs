@@ -82,6 +82,19 @@ export const exhibits = [
     credit: "chaindrop on Reddit / Wikimedia Commons (public domain)",
     creditUrl: "https://en.wikipedia.org/wiki/Will_Smith_eating_spaghetti_test",
   },
+  {
+    slug: "juicero",
+    wing: "food-court",
+    title: "Connected Juicer",
+    date: "April 2017",
+    origin: "Juicero, San Francisco, California, USA",
+    medium: "Aluminum, Wi-Fi, $120 million of venture capital",
+    note: "The press applied up to four tons of force to a sealed bag of chopped fruit and vegetables. In 2017, reporters found the bag could also be squeezed by hand.",
+    photo: "A Juicero bag squeezed by hand, next to the press",
+    credit: "Bloomberg (via Snopes)",
+    creditUrl: "https://www.snopes.com/2017/04/19/juicer-two-hands/",
+    isNew: true,
+  },
 
   // ---------- Hall of Events That Did Not Happen ----------
   {

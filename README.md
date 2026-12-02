@@ -48,6 +48,7 @@ Updated on every build.
 | `miliband-bacon-sandwich` | Ed Miliband mid-bite | added |
 | `glue-pizza` | Screenshot of the AI answer recommending glue | missing |
 | `will-smith-spaghetti` | A frame from the AI video | added |
+| `juicero` | A Juicero bag squeezed by hand, next to the press | added |
 
 ### Hall of Events That Did Not Happen
 
