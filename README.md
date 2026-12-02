@@ -102,7 +102,7 @@ Updated on every build.
 | `leaning-tower` | The Leaning Tower of Pisa | added |
 | `corvette-sinkhole` | A Corvette crushed in the sinkhole, displayed at the National Corvette Museum | added |
 | `walkie-scorchie` | 20 Fenchurch Street seen from street level | added |
-| `bush-segway` | A photo sequence of George W. Bush falling off a Segway | added |
+| `segway` | A Segway standing alone in a forest | added |
 | `sinclair-c5` | A Sinclair C5 seen from the side | added |
 | `pontiac-aztek` | A red 2001 Pontiac Aztek | added |
 | `starship` | Starship lifting off on its first integrated test flight | added |
