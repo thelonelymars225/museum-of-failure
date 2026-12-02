@@ -1,0 +1,409 @@
+/* Museum of Failure - main stylesheet v2.1 */
+
+body {
+  margin: 0;
+  padding: 20px 0 30px;
+  font-family: Verdana, Tahoma, Arial, sans-serif;
+  font-size: 12px;
+  color: #333333;
+  background-color: #d9e2ec;
+  background-image: repeating-linear-gradient(45deg, #d9e2ec 0, #d9e2ec 6px, #e3eaf2 6px, #e3eaf2 12px);
+}
+
+a { color: #1f4f8a; text-decoration: none; }
+a:hover { color: #ff6600; text-decoration: underline; }
+
+#container {
+  width: 780px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #8a9bb0;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- header ---------- */
+
+#header {
+  position: relative;
+  height: 124px;
+  background: linear-gradient(#5b8bc6, #1d4a85);
+  border-bottom: 1px solid #0f2d55;
+  overflow: hidden;
+}
+
+#header:after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 50%;
+  background: linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.08));
+}
+
+#logo {
+  position: absolute;
+  left: 24px;
+  top: 18px;
+  margin: 0;
+  font-family: "Trebuchet MS", Georgia, serif;
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  color: #ffffff;
+  text-shadow: 1px 2px 2px rgba(0, 0, 0, 0.45);
+  -webkit-box-reflect: below -8px linear-gradient(transparent 62%, rgba(255, 255, 255, 0.28));
+  z-index: 2;
+}
+
+#beta {
+  display: inline-block;
+  vertical-align: top;
+  margin: 6px 0 0 6px;
+  padding: 2px 6px;
+  font-family: Verdana, sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-shadow: none;
+  background: linear-gradient(#ffa040, #e05a00);
+  border: 1px solid #b34700;
+  border-radius: 3px;
+  transform: rotate(8deg);
+}
+
+#tagline {
+  position: absolute;
+  left: 27px;
+  top: 92px;
+  margin: 0;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 13px;
+  color: #cfe0f5;
+  z-index: 2;
+}
+
+#est {
+  position: absolute;
+  right: 22px;
+  top: 30px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(#ffe680, #e0a800);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  font-family: Georgia, serif;
+  color: #5a3d00;
+  z-index: 2;
+}
+
+#est span { display: block; font-size: 10px; margin-top: 14px; text-transform: uppercase; letter-spacing: 1px; }
+#est strong { display: block; font-size: 17px; }
+
+/* ---------- tabs ---------- */
+
+#tabs {
+  margin: 0;
+  padding: 10px 0 0 14px;
+  list-style: none;
+  background: linear-gradient(#e9eef4, #d3dce7);
+  border-bottom: 1px solid #9fb0c4;
+  height: 27px;
+}
+
+#tabs li { float: left; margin-right: 3px; }
+
+#tabs a {
+  display: block;
+  padding: 6px 16px 5px;
+  font-family: Tahoma, Verdana, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  color: #3a4f68;
+  background: linear-gradient(#ffffff, #dde4ec);
+  border: 1px solid #9fb0c4;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+}
+
+#tabs a:hover { color: #ff6600; text-decoration: none; background: linear-gradient(#ffffff, #f0f3f7); }
+
+#tabs li.active a {
+  color: #1d4a85;
+  background: #ffffff;
+  padding-bottom: 6px;
+  position: relative;
+  top: 1px;
+}
+
+/* ---------- breadcrumb ---------- */
+
+#breadcrumb {
+  padding: 7px 14px;
+  font-size: 11px;
+  color: #777777;
+  background: #f7f9fb;
+  border-bottom: 1px dotted #b8c4d2;
+}
+
+/* ---------- layout ---------- */
+
+#sidebar { float: left; width: 190px; padding: 14px 0 14px 14px; }
+#content { margin-left: 218px; padding: 14px 18px 18px 0; }
+.clear { clear: both; }
+
+/* ---------- sidebar boxes ---------- */
+
+.box { margin-bottom: 14px; border: 1px solid #a9b9cc; background: #f4f7fa; }
+
+.box h3 {
+  margin: 0;
+  padding: 5px 8px;
+  font-family: Tahoma, Verdana, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffffff;
+  background: linear-gradient(#7b9cc4, #3f6698);
+  border-bottom: 1px solid #2f5079;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+}
+
+.box ul { margin: 0; padding: 6px 8px; list-style: none; }
+.box li { padding: 4px 0; border-bottom: 1px dotted #c5d1de; font-size: 11px; }
+.box li:last-child { border-bottom: none; }
+.box li:before { content: "\00bb\00a0"; color: #ff6600; font-weight: bold; }
+.box li.current a { font-weight: bold; color: #333333; }
+.box .count { color: #999999; }
+.box p { margin: 0; padding: 8px; font-size: 11px; line-height: 1.6; }
+
+.new {
+  display: inline-block;
+  padding: 0 3px;
+  font-size: 9px;
+  font-weight: bold;
+  color: #ffffff;
+  background: #cc0000;
+  border-radius: 2px;
+  vertical-align: 1px;
+}
+
+#counter { text-align: center; padding: 10px 8px; font-size: 11px; }
+
+#counter span {
+  display: inline-block;
+  margin: 4px 0;
+  padding: 2px 6px;
+  font-family: "Courier New", monospace;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #33ff33;
+  background: #000000;
+  border: 2px inset #666666;
+}
+
+/* ---------- exhibit ---------- */
+
+.exhibit-no {
+  margin: 0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #999999;
+}
+
+h2 {
+  margin: 2px 0 14px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: normal;
+  color: #1d4a85;
+  border-bottom: 2px solid #e3e9f0;
+  padding-bottom: 6px;
+}
+
+.photo { text-align: center; margin-bottom: 16px; }
+
+.photo img {
+  max-width: 100%;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid #b8c4d2;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.photo .caption { display: block; margin-top: 5px; font-size: 10px; color: #999999; }
+
+table.label {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #a9b9cc;
+  margin-bottom: 14px;
+}
+
+table.label th,
+table.label td { padding: 6px 9px; border: 1px solid #c9d6e6; text-align: left; vertical-align: top; }
+
+table.label th {
+  width: 120px;
+  font-size: 11px;
+  color: #3a4f68;
+  background: linear-gradient(#f1f5f9, #e1e8f0);
+}
+
+table.label tr:nth-child(even) td { background: #f6f9fc; }
+
+table.label caption {
+  caption-side: top;
+  text-align: left;
+  padding: 5px 9px;
+  font-family: Tahoma, Verdana, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffffff;
+  background: linear-gradient(#7b9cc4, #3f6698);
+  border: 1px solid #2f5079;
+  border-bottom: none;
+}
+
+.note {
+  padding: 10px 12px 10px 12px;
+  margin-bottom: 18px;
+  background: #ffffe0;
+  border: 1px dashed #d4c36a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.note strong { color: #7a6400; }
+
+/* ---------- glossy buttons ---------- */
+
+.pager { overflow: hidden; }
+
+.btn {
+  display: inline-block;
+  padding: 6px 16px;
+  font-family: Tahoma, Verdana, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.35);
+  background: linear-gradient(#8fb4e0 0%, #4f80bd 50%, #3a6aa8 51%, #4d7fbd 100%);
+  border: 1px solid #2c548a;
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.btn:hover {
+  color: #ffffff;
+  text-decoration: none;
+  background: linear-gradient(#ffc285 0%, #ff8a1f 50%, #f07000 51%, #ff8a1f 100%);
+  border-color: #b85500;
+}
+
+.btn.prev { float: left; }
+.btn.next { float: right; }
+.pager .back { display: block; text-align: center; padding-top: 7px; font-size: 11px; }
+
+/* ---------- footer ---------- */
+
+#footer {
+  padding: 12px 14px 14px;
+  text-align: center;
+  font-size: 10px;
+  color: #777777;
+  background: linear-gradient(#f2f5f8, #dfe6ee);
+  border-top: 1px solid #b8c4d2;
+}
+
+#footer p { margin: 0 0 6px; }
+
+.badges { margin-top: 8px; }
+
+.badge {
+  display: inline-block;
+  margin: 0 2px;
+  font-family: Verdana, sans-serif;
+  font-size: 9px;
+  line-height: 13px;
+  border: 1px solid #000000;
+  text-decoration: none;
+}
+
+.badge b { display: inline-block; padding: 0 3px; font-weight: normal; }
+.badge .l { background: #666666; color: #ffffff; }
+.badge .w3c { background: #ffcc00; color: #000000; }
+.badge .css { background: #1f6fc5; color: #ffffff; }
+.badge .rss { background: #ff6600; color: #ffffff; }
+.badge .ff { background: #e66000; color: #ffffff; }
+
+/* ---------- v2.2 additions ---------- */
+
+#logo a { color: #ffffff; text-decoration: none; }
+#logo a:hover { color: #ffffff; text-decoration: none; }
+
+.intro { font-size: 12px; line-height: 1.7; margin: 0 0 14px; }
+
+#content .box { margin-bottom: 16px; }
+.featured-body { display: flex; gap: 12px; align-items: center; padding: 10px; }
+.featured-body p { margin: 0 0 4px; padding: 0; }
+.featured-body .featured-title { font-family: Georgia, serif; font-size: 17px; }
+.featured-body .featured-meta { color: #777777; font-size: 11px; }
+
+.thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  padding: 2px;
+  background: #ffffff;
+  border: 1px solid #b8c4d2;
+  vertical-align: middle;
+}
+
+.thumb-ph {
+  display: inline-block;
+  width: 64px;
+  height: 64px;
+  padding-top: 18px;
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 10px;
+  line-height: 13px;
+  color: #999999;
+  background: #eef2f6;
+  border: 1px dashed #b8c4d2;
+  vertical-align: middle;
+}
+
+table.collection { margin-bottom: 18px; }
+table.collection th { width: auto; }
+table.collection .c-thumb { width: 72px; text-align: center; }
+table.collection .c-no { width: 40px; color: #999999; font-family: "Courier New", monospace; }
+table.collection .c-date { width: 130px; color: #555555; }
+table.collection td { vertical-align: middle; }
+
+.placeholder {
+  display: inline-block;
+  width: 400px;
+  max-width: 100%;
+  padding: 90px 0;
+  box-sizing: border-box;
+  background: repeating-linear-gradient(45deg, #f4f7fa 0, #f4f7fa 10px, #eaeff5 10px, #eaeff5 20px);
+  border: 1px solid #b8c4d2;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.placeholder span { display: block; }
+.ph-title { font-family: Georgia, serif; font-size: 16px; color: #3a4f68; }
+.ph-sub { margin-top: 4px; font-size: 11px; color: #888888; }
+
+.construction { text-align: center; border: 1px solid #c9b100; background: #fffbe0; }
+.construction p { margin: 8px 12px; }
+.stripes { height: 14px; background: repeating-linear-gradient(-45deg, #ffcc00 0, #ffcc00 12px, #222222 12px, #222222 24px); }
+.construction-title { font-family: "Trebuchet MS", sans-serif; font-size: 22px; font-weight: bold; color: #333333; text-transform: uppercase; letter-spacing: 2px; padding-top: 10px; }
+.construction-meta { font-size: 10px; color: #999999; padding-bottom: 8px; }
