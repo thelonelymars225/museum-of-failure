@@ -118,9 +118,9 @@ export const exhibits = [
     origin: "Cats, Universal Pictures",
     medium: "Celebrities, computer-generated fur, human hands",
     note: "An updated version with improved visual effects was sent to cinemas after the film had already opened.",
-    photo: "The Cats film poster",
-    credit: "Universal Pictures (via Wikipedia)",
-    creditUrl: "https://en.wikipedia.org/wiki/Cats_(2019_film)",
+    photo: "Rebel Wilson's cat watching a line of dancing cockroaches with human faces",
+    credit: "Universal Pictures (via Rotten Tomatoes)",
+    creditUrl: "https://editorial.rottentomatoes.com/article/you-can-now-watch-10-insane-scenes-from-cats-free/",
   },
 
   // ---------- Live Demo Wing ----------
